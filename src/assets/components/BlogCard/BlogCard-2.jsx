@@ -10,7 +10,7 @@ export default function BlogCard2() {
             key={post.id}
             className="flex flex-col md:flex-row w-full bg-black rounded-lg overflow-hidden shadow-lg group"
           >
-            {/* Image */}
+            {/*&&&&&&&&&&&&&& Image &&&&&&&&&&&&&&*/}
             <div className="w-full md:w-1/3 h-40 md:h-auto overflow-hidden">
               <img
                 src={post.image}
@@ -19,7 +19,7 @@ export default function BlogCard2() {
               />
             </div>
 
-            {/* Content */}
+            {/*&&&&&&&&&&&&&& Content &&&&&&&&&&&&&&*/}
             <div className="p-4 flex flex-col justify-center w-full md:w-2/3">
               <span className="px-3 py-1 bg-orange-500/10 text-orange-500 text-xs rounded-full w-fit">
                 {post.category}
